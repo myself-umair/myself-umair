@@ -62,7 +62,7 @@ A real-time threat intelligence dashboard that brings **19 cybersecurity researc
 
 <p align="center">
   <a href="https://scamtracer-nox.vercel.app/">
-    <img src="https://raw.githubusercontent.com/myself-umair/Nox-ScamTracer/HEAD/evidence/screenshots/website/02-console-scam-verdict.png" width="100%" alt="ScamTracer investigation console showing a scam verdict, risk score, and supporting evidence" />
+    <img src="https://raw.githubusercontent.com/myself-umair/Nox-ScamTracer/HEAD/website/public/nox/sticker-detective.png" width="50%" alt="ScamTracer investigation console showing a scam verdict, risk score, and supporting evidence" />
   </a>
 </p>
 
