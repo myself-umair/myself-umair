@@ -1,177 +1,143 @@
-![Umair Jamal banner: a hooded mascot with glowing red eyes pointing at the viewer, beside the title UMAIR JAMAL, Cybersecurity Enthusiast and SOC Analyst in Training](assets/banner/hero-banner.png)
-
-![Hooded mascot inside a glowing red ring](assets/stickers/pfp.png)**Watch every log. Hunt every threat. Stop every breach.**
-
-[Portfolio](https://umairjamal.vercel.app/)  ·  [GitHub](https://github.com/myself-umair)  ·  [LinkedIn](https://linkedin.com/in/myself-umair/)  ·  [Email](mailto:umairjamal@proton.me)
-
----
-
-<table style="min-width: 50px;">
-<colgroup><col style="min-width: 25px;"><col style="min-width: 25px;"></colgroup><tbody><tr><td colspan="1" rowspan="1"><h3>01 · Who I am</h3><p>I'm Umair, an 18-year-old college student at PakTurk Maarif who wants to defend networks for a living. I got hooked on security after my first capture-the-flag event. Since then most of my evenings have gone to log files, packet captures and home lab machines.</p><p>My goal is a junior SOC analyst role: triaging alerts, learning from senior responders, and growing into threat hunting and incident response.</p></td><td colspan="1" rowspan="1" style="text-align: center;"><img src="assets/stickers/enthusiast.png" alt="Hooded mascot holding a Cybersecurity Enthusiast sign" width="210"></td></tr></tbody>
-</table>
-
-### 02 · How I learn
-
-I learn by building and breaking things in my own lab, then writing the detection rule that would have caught the attack. Phishing emails, brute-force attempts and suspicious processes are the cases I like most, because each one turns scattered logs into a single story about who did what, and how.
-
-I also share what I learn. My cheat sheets and write-ups are written so beginners can follow them.
-
-![Hooded mascot with a question mark, captioned Think Different](assets/stickers/think.png)  
-
-![Terminal panel reading whoami: Cyber Security Enthusiast, SOC Analyst, Threat Hunter in Training](assets/stickers/whoami.png)
+<div align="center">
+  <img src="assets/stickers/pfp.png" width="148" alt="Umair Jamal's hooded red X-eyes mascot" />
+  <h1>Umair Jamal</h1>
+  <p><strong>Cybersecurity Enthusiast · SOC Analyst in Training</strong></p>
+  <p><em>Investigate. Analyze. Hunt.</em></p>
+  <p>
+    <a href="https://umairjamal.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-101820?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/myself-umair/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:umairjamal@proton.me"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
+  </p>
+</div>
 
 ---
 
-## What I Do
+## About
 
-<table style="min-width: 50px;">
-<colgroup><col style="min-width: 25px;"><col style="min-width: 25px;"></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>Blue Team &amp; SOC Operations</strong><br>Wazuh, Sysmon, Splunk, Elasticsearch, alert triage, custom detection rules mapped to MITRE ATT&amp;CK.</p><p><strong>Threat Intelligence &amp; Hunting</strong><br>VirusTotal, URLScan, Any.run, hash verification, IOC lookups, phishing analysis and header inspection.</p><p><strong>Network Security</strong><br>Wireshark, Zeek, tcpdump, pfSense and OPNsense, IP addressing, packet analysis.</p></td><td colspan="1" rowspan="1"><p><strong>Offensive Security &amp; Research</strong><br>TryHackMe and Hack The Box practice, Burp Suite, Metasploit, CyberChef, OWASP material, all on lab targets.</p><p><strong>Malware Analysis &amp; Reverse Engineering</strong><br>Early stage. I'm learning this area now and will count it as demonstrated only once it shows up in my work.</p><p><strong>Security Automation &amp; Agentic AI</strong><br>Python network scanners and log parsers, Bash hardening checks, and AI that assists analysis without making the final call (as in ScamTracer).</p></td></tr></tbody>
-</table>
+I'm a cybersecurity-focused student at **Pak-Turk Maarif International Schools and Colleges**, interested in understanding how attacks happen and how defenders can detect, investigate, and respond to them.
 
-![Hooded mascot holding a magnifying glass, captioned Investigate Analyze Hunt](assets/stickers/investigate.png)  
+I learn by building, experimenting in controlled environments, and turning what I discover into practical projects. **Offensive security is a major interest of mine**, while I'm actively developing my blue-team and SOC skills through security tooling, threat research, and hands-on practice.
 
-![Hooded mascot behind a padlock shield, captioned Blue Team](assets/stickers/blue-team.png)  
+I care about evidence over assumptions, useful tools over empty claims, and sharing what I learn along the way.
 
-![Hooded mascot with a crosshair, captioned Threat Hunting](assets/stickers/threat-hunting.png)
+## Areas I'm Exploring
 
----
+| Focus | What interests me |
+| --- | --- |
+| **Blue Team & SOC** | Alert triage, SIEM workflows, detection logic, incident investigation |
+| **Threat Intelligence** | IOC research, phishing analysis, vulnerability intelligence, threat reporting |
+| **Threat Hunting** | Connecting endpoint, network, and log evidence to investigate suspicious activity |
+| **Offensive Security** | Web security, attack techniques, reconnaissance, and responsible lab testing |
+| **Network Security** | Packet analysis, host discovery, network visibility, and traffic investigation |
+| **Security + AI** | Practical AI assistance for investigation, analysis, and security workflows |
 
-## Featured Projects
+<p align="center">
+  <img src="assets/stickers/investigate.png" width="190" alt="Hooded mascot investigating with a magnifying glass" />
+</p>
 
-![Hooded mascot with a laptop, captioned Explore My Projects](assets/stickers/explore.png)
+## Selected Projects
 
-Each project below is a finished application or a public repository. Links and stacks were checked against the repositories.
+These projects reflect the kind of security problems I enjoy exploring: making threat information easier to understand, helping people investigate suspicious content, and improving visibility into networks.
 
-### 01 · CyberShield: Live Threat Intelligence
+### 01 · CyberShield — Live Threat Intelligence
 
-![CyberShield banner](https://raw.githubusercontent.com/myself-umair/CyberShield/HEAD/assets/CyberShield-Banner.png)A real-time threat dashboard that combines news from 19 security sources with the official CISA Known Exploited Vulnerabilities (KEV) catalog.
+<p align="center">
+  <a href="https://cybershield-news.vercel.app/">
+    <img src="https://raw.githubusercontent.com/myself-umair/CyberShield/HEAD/assets/CyberShield-Banner.png" width="100%" alt="CyberShield live threat intelligence banner" />
+  </a>
+</p>
 
-- **Problem:** threat news is scattered across many sites, and it is hard to tell which vulnerabilities attackers are actually exploiting.
-- **Features:** live feed with per-article severity, category filters (ransomware, zero-days, CVEs, breaches), a source manager, and a KEV exploitation matrix.
-- **Stack:** Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4.
-- **Links:** [Live demo](https://cybershield-news.vercel.app/) · [Repository](https://github.com/myself-umair/CyberShield)
+A real-time threat intelligence dashboard that brings **19 cybersecurity research streams** together with the official **CISA Known Exploited Vulnerabilities (KEV)** catalog.
 
-![Hooded mascot at a laptop, captioned Code Secure Defend](assets/stickers/laptop-01.png)
+- Aggregates security news into a unified, ranked feed.
+- Classifies stories by severity and threat category.
+- Surfaces exploited vulnerability intelligence from CISA KEV.
+- Includes source controls, threat analytics, and multiple visual themes.
 
-### 02 · Nox · ScamTracer: Scam Investigation Platform
+**Built with:** Next.js · React · TypeScript · Tailwind CSS
 
-![ScamTracer investigation console showing a scam verdict with risk score and evidence](https://raw.githubusercontent.com/myself-umair/Nox-ScamTracer/HEAD/evidence/screenshots/website/02-console-scam-verdict.png)*Scams hide in the dark. Nox doesn't.* ScamTracer examines a suspicious message, URL, domain, phone number, IP address, file hash or supported file, then returns a verdict, a risk score, the evidence behind it and next steps.
+**[Live platform](https://cybershield-news.vercel.app/) · [Source code](https://github.com/myself-umair/CyberShield)**
 
-- **Problem:** delivery notices, payment requests and bank alerts are hard for ordinary people to check before they act.
-- **Features:** verdicts from `MALICIOUS` to `NO KNOWN THREAT`, a 0–100 risk score, an evidence ledger with sources, a case reference, and downloadable case reports.
-- **Design choice:** deterministic rules and source results decide the verdict. The AI assistant explains results and helps with language. English, Roman Urdu and Urdu are supported.
-- **Stack:** Next.js 16, TypeScript (strict), Node.js with a WhatsApp bridge, Vercel, and an AI layer for language help.
-- **Links:** [Live website](https://scamtracer-nox.vercel.app) · [Repository](https://github.com/myself-umair/Nox-ScamTracer)
+### 02 · Nox — ScamTracer
 
-![Nox, the detective cat mascot of ScamTracer](https://raw.githubusercontent.com/myself-umair/Nox-ScamTracer/HEAD/website/public/nox/sticker-detective.png)
+<p align="center">
+  <a href="https://scamtracer-nox.vercel.app/">
+    <img src="https://raw.githubusercontent.com/myself-umair/Nox-ScamTracer/HEAD/evidence/screenshots/website/02-console-scam-verdict.png" width="100%" alt="ScamTracer investigation console showing a scam verdict, risk score, and supporting evidence" />
+  </a>
+</p>
 
-### 03 · Shadowmap: ARP Network Mapper
+An evidence-first scam investigation platform designed to help people examine suspicious digital content before acting on it. It can investigate messages, URLs, domains, IP addresses, phone numbers, file hashes, and supported files.
 
-![Shadowmap console showing a subnet scan with per-device details](https://raw.githubusercontent.com/myself-umair/Shadowmap/HEAD/Shadowmap.png)
+- Returns a verdict, risk score, supporting evidence, and practical next steps.
+- Keeps deterministic analysis and source results responsible for security decisions.
+- Uses AI to assist with explanations rather than inventing evidence or deciding the verdict.
+- Nox provides a more approachable investigation experience, including English, Urdu, and Roman Urdu support.
 
-A Python network scanner that sweeps a subnet, fingerprints each live host (MAC, vendor, latency, OS guess) and draws the network as an interactive topology map.
+**[Live platform](https://scamtracer-nox.vercel.app/) · [Source code](https://github.com/myself-umair/Nox-ScamTracer)**
 
-- **Problem:** on a home or lab network it is hard to see every device, or to spot an unknown one.
-- **Features:** Scapy ARP scan, topology view with colour-coded device types, last-scan statistics, and one-click JPG export.
-- **Stack:** Python 3.7+, Scapy, PyQt5, NetworkX, PyVis. Runs on Windows and Linux.
-- **Scope:** built for authorised networks only.
-- **Link:** [Repository](https://github.com/myself-umair/Shadowmap)
+### 03 · Shadowmap — ARP Network Mapper
 
----
+<p align="center">
+  <a href="https://github.com/myself-umair/Shadowmap">
+    <img src="https://raw.githubusercontent.com/myself-umair/Shadowmap/HEAD/Shadowmap-Banner.png" width="100%" alt="Shadowmap network mapper banner" />
+  </a>
+</p>
 
-## Technical Skills
+A cross-platform network discovery tool that maps reachable devices on a local network and visualizes them in an interactive topology.
 
-<table style="min-width: 50px;">
-<colgroup><col style="min-width: 25px;"><col style="min-width: 25px;"></colgroup><tbody><tr><td colspan="1" rowspan="1"><p><strong>Programming &amp; Scripting</strong><br>Python, Bash, TypeScript</p><p><strong>Cybersecurity</strong><br>Blue team, SIEM, threat hunting, DFIR, phishing analysis, MITRE ATT&amp;CK, alert triage, hardening basics</p><p><strong>Networking</strong><br>IP addressing and subnetting, IPv6, Ethernet and routers, wireless setup, Wireshark, Zeek, tcpdump, pfSense, OPNsense</p><p><strong>Security Tools</strong><br>Wazuh, Sysmon, Splunk, Elasticsearch, Burp Suite, Metasploit, CyberChef, VirusTotal, URLScan, Any.run</p></td><td colspan="1" rowspan="1"><p><strong>Development &amp; Automation</strong><br>Next.js, React, Node.js, Docker, Python automation, log parsers, network scanners</p><p><strong>Operating Systems</strong><br>Ubuntu, Debian, Kali Linux, Linux log analysis and hardening basics</p><p><strong>Platforms</strong><br>TryHackMe, Hack The Box, Blue Team Labs Online, LetsDefend, CyberDefenders, Vercel, GitHub</p></td></tr></tbody>
-</table>
+- Discovers hosts using ARP scanning, with a ping-sweep fallback.
+- Enriches devices with MAC vendor, hostname, latency, and heuristic OS information.
+- Includes an embedded 52,085-entry MAC vendor database.
+- Visualizes discovered devices in an interactive network map and supports image export.
 
-![Hooded mascot beside a shield with a padlock, captioned Security First](assets/stickers/security-first.png)  
+**Built with:** Python · Scapy · PyQt5 · PyVis · NetworkX
 
-![Hooded mascot with headphones beside a shield, captioned SOC Analyst in Training](assets/stickers/training.png)
+**[Source code](https://github.com/myself-umair/Shadowmap)**
 
----
+## Tools & Technologies
 
-## Learning & Current Focus
+The tools below are part of my current project work, labs, and learning. This is a snapshot of what I'm exploring—not a claim of equal proficiency across every tool.
 
-Things I'm working on right now. This is learning in progress, not demonstrated expertise.
+- **Programming:** Python, Bash, TypeScript
+- **Blue Team & Analysis:** Wazuh, Sysmon, Splunk, Elasticsearch, MITRE ATT&CK
+- **Network Analysis:** Wireshark, Zeek, tcpdump, Scapy
+- **Security Research:** Burp Suite, Metasploit, CyberChef, VirusTotal, URLScan
+- **Development:** Git, GitHub, Next.js, React, Node.js, Tailwind CSS
+- **Environments:** Linux, Ubuntu, Debian, Kali Linux
 
-- **Zeek logs** and reading network telemetry at scale
-- **MITRE ATT&CK mapping** of lab attacks to detection coverage
-- **Splunk SPL** for hunting and correlation
-- **DNS tunnelling detection**
-- **AI-assisted security work**, especially where AI helps an analyst explain findings while people make the final decision
+## Current Learning Focus
 
-![Hooded mascot with a glowing brain, captioned Always Learning](assets/stickers/always-learning.png)  
-
-![Terminal panel reading Security In Progress with a loading bar](assets/stickers/progress.png)
-
----
+- Improving SOC investigation workflows and alert triage.
+- Reading network telemetry and getting more comfortable with Zeek logs.
+- Writing and refining detection logic with MITRE ATT&CK context.
+- Exploring offensive security techniques in authorized labs.
+- Learning more about malware analysis and reverse engineering.
+- Exploring responsible, analyst-led uses of agentic AI in cybersecurity.
 
 ## Certifications & Achievements
 
-**Cisco Networking Academy** (course completions, verifiable on the portfolio)
+- **Certified Cybersecurity Foundations** — Hackviser · November 2026
+- **Certificate of Appreciation — Pak Crypt International Symposium on Cybersecurity 2026** · November 2026
+- **Build City Hackathon** — Participant · November 2026
+- **STEM 2026 College Competition** — Certificate of Participation · October 2026
+- **Introduction to Cybersecurity** — Cisco Networking Academy · September 2026
+- **Networking Basics** — Cisco Networking Academy · September 2026
+- **Python Bootcamp — Certificate of Outstanding Performance** — Pak-Turk Maarif · October 2025
 
-- **Introduction to Cybersecurity**, issued Sep 19, 2026. Covers cyber threats, common vulnerabilities, online protection and security careers.
-- **Networking Basics**, issued Sep 26, 2026. Covers network types, Ethernet and IP addressing, IPv6, routers and wireless setup.
+More about my background and credentials: **[LinkedIn](https://www.linkedin.com/in/myself-umair/)** · **[Portfolio](https://umairjamal.vercel.app/)**
 
-**Education**
+## Let's Connect
 
-- FBISE Matriculation (SSC): 88.45% aggregate, PakTurk Maarif
-- FBISE HSSC-I (First Year): 88.57% aggregate, PakTurk Maarif
-- HSSC-II (Second Year): in progress
+I'm always glad to connect with people who build, investigate, learn, and share in cybersecurity.
 
-**Lab practice** (self-reported on the portfolio)
+- **Portfolio:** [umairjamal.vercel.app](https://umairjamal.vercel.app/)
+- **GitHub:** [@myself-umair](https://github.com/myself-umair)
+- **LinkedIn:** [linkedin.com/in/myself-umair](https://www.linkedin.com/in/myself-umair/)
+- **Email:** [umairjamal@proton.me](mailto:umairjamal@proton.me)
 
-- 40+ labs and rooms completed
-- 30+ phishing cases investigated
-- 15 PCAP analyses
-- 12 detection rules written
-
-![Hooded mascot with a check mark, captioned Access Granted](assets/stickers/access-granted.png)
-
----
-
-## Open Source & GitHub Activity
-
-![Hooded mascot with open arms, captioned Open Source](assets/stickers/open-source.png)  
-
-![Hooded mascot with a pull request sign, captioned Pull Requests Welcome](assets/stickers/pull-request.png)
-
-![GitHub stats for myself-umair](https://github-readme-stats.vercel.app/api?username=myself-umair&show_icons=true&theme=transparent&hide_border=true&title_color=E5141E&icon_color=00E5FF&text_color=FFFFFF) 
-
-![Most-used languages for myself-umair](https://github-readme-stats.vercel.app/api/top-langs/?username=myself-umair&layout=compact&theme=transparent&hide_border=true&title_color=E5141E&text_color=FFFFFF)
-
-![Contribution streak for myself-umair](https://streak-stats.demolab.com/?user=myself-umair&theme=transparent&hide_border=true&background=0D0D0D00&ring=E5141E&fire=E5141E&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=FFFFFF)
-
-![Hooded mascot holding a glowing gold star, captioned Leave a Star](assets/stickers/star.png)  
-
-![Hooded mascot giving a thumbs up beside a gold star, captioned Leave a Star](assets/stickers/star-01.png)
-
----
-
-## Connect With Me
-
-|  |  |
-| --- | --- |
-| **Portfolio** | [umairjamal.vercel.app](https://umairjamal.vercel.app/) |
-| **GitHub** | [github.com/myself-umair](https://github.com/myself-umair) |
-| **LinkedIn** | [linkedin.com/in/myself-umair](https://linkedin.com/in/myself-umair/) |
-| **Email** | [umairjamal@proton.me](mailto:umairjamal@proton.me) |
-
-![Hooded mascot with a LinkedIn badge, captioned Let's Connect](assets/stickers/lets-connect.png)  
-
-![GitHub mascot logo with glowing red eyes](assets/stickers/github.png)
-
----
-
-![Hooded mascot giving a thumbs up](assets/stickers/like.png)
-
-**Security is a habit, not a product. Read the logs, question the alert, share what you learn.**
-
-If a project here helped you, a star on the repo means a lot. Explore the repositories, open an issue if something breaks, and say hello.
-
-![Hooded mascot pointing at the viewer, captioned Follow Me](assets/stickers/follow.png)  
-
-![Hooded mascot waving, captioned Thanks for Visiting](assets/stickers/thanks.png)  
-
-![Terminal reading sudo make a safer world](assets/stickers/sudo.png)
+<div align="center">
+  <img src="assets/stickers/like.png" width="112" alt="Hooded mascot giving a thumbs-up" />
+  <p><strong>Thanks for stopping by.</strong></p>
+  <p>If one of my projects is useful to you, consider leaving it a ⭐.</p>
+  <sub>Stay curious. Think critically. Build responsibly.</sub>
+</div>
